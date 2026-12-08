@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    /* height:200px;
+    width:200px; */
+    border:2px solid black;
+
+} 
+
+.md-container{
+    border:2px solid black;
+
+}
+
+.lg-container{
+    border:2px solid black;
+}
