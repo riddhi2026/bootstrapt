@@ -1,0 +1,17 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  border: 6px solid #ac46c0;
+}
+.row {
+  border: 4px solid #633855;
+}
+.col-12 {
+  border: 3px solid #b89ab8;
+  height: 50px;
+  width: 100px;
+}

@@ -1,0 +1,20 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    border: 2px solid blue;
+}
+
+.row {
+    border: 2px dodgerblue;
+}
+
+.col-8,.col-4 {
+    border: 5px solid cadetblue;
+}
+.col-12{
+    
+}

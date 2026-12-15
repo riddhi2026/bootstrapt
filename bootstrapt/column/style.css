@@ -1,0 +1,18 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    border: 6px solid rgb(211, 174, 52);
+}
+
+.row {
+    border: 4px dotted rgb(87, 74, 55);
+}
+
+.col {
+    border: 3px solid rgb(143, 70, 18);
+
+}
